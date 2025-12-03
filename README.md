@@ -1,16 +1,26 @@
-## Hi there 👋
+# 👋 Salut! Eu sunt Valeria
 
-<!--
-**valeriabodrug/valeriabodrug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Am 19 ani și învăț la CEITI, specialitatea Web. Îmi place să creez pagini moderne și să descopăr lucruri noi .
 
-Here are some ideas to get you started:
+## 🔧 Ce știu să fac
+- HTML / CSS / JavaScript (nivel începător–mediu)
+- Design simplu în Figma / Canva
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Ce învăț acum
+- Responsive design
+- PHP
+- Proiecte practice pentru portofoliu
+
+## ❤️ Interese
+- Web design
+- Proiecte creative
+- Tehnologie & educație
+- Culori, layout-uri și idei noi
+
+## 😄 Despre mine
+- Învăț cel mai bine noaptea 🌙
+- Latte = aliatul meu principal ☕
+
+## 📫 Contact
+Email: valeriabodrug25@gamil.com
